@@ -38,7 +38,7 @@ const batchHistory = [
     { beer: "Piccadilly Bitter", brewedOn: "2018-10-20", abv: "4.7%", ibu: 37, ebc: 22.5, og: "1.050", fg: "1.014" },
     { beer: "Skeisen Weiss Wisswass Weizen-Wasser", displayName: "Skeisen Weiss Wisswass Weizen-Wasser - Batch #7", brewedOn: "2019-03-02" },
     { beer: "Easy Livin’ 2.0", brewedOn: "2019-06-02", abv: "5.9%", ibu: 39, ebc: 14.2, og: "1.056", fg: "1.011" },
-    { beer: "Julesprettøl", brewedOn: "2019-12-16" },
+    { beer: "Julesprettøl", brewedOn: "2019-12-16", abv: "0.5%", og: "1.037", fg: "1.033" },
     { beer: "Sprett Saison", brewedOn: "2020-01-12", abv: "4.3%", ibu: 39, ebc: 8.7, og: "1.040", fg: "1.007" },
     { beer: "SvinPils", brewedOn: "2017-03-03" },
     { beer: "Funky Flaten", brewedOn: "2017-03-18" },
