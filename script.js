@@ -590,7 +590,13 @@ function openModal(beer, img) {
     }
 
     if (beer.ingredients) {
-        details += `<div><strong>Bryggedata:</strong> ${beer.ingredients}</div>`;
+        const waterSourceDate = beer.batchRecord?.brewedOn || `${beer.year}-01-01`;
+        const waterSource = waterSourceDate >= "2026-04-01" ? "Jonsvatnet" : "Maridalsvannet";
+        const ingredients = beer.ingredients.replace(
+            /(<h4>Vannjustering(?: og tilsetninger)?)(<\/h4>)/g,
+            `$1 (${waterSource})$2`
+        );
+        details += `<div><strong>Bryggedata:</strong> ${ingredients}</div>`;
     }
 
     const beerBatches = batchHistory
