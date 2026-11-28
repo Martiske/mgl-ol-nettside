@@ -43,7 +43,7 @@ const batchHistory = [
     { beer: "Pils Under Press", batch: 9, brewedOn: "2022-08-23", abv: "5.4%", ibu: 37, ebc: 6, og: "1.047", fg: "1.006" },
     { beer: "Porter Salut Britain", batch: 10, brewedOn: "2022-10-13", abv: "6.2%", ibu: 32, ebc: 71, og: "1.062", fg: "1.015" },
     { beer: "Pure Pale Ale", batch: 11, brewedOn: "2023-05-21", abv: "4.9%", ibu: 39, ebc: 16, og: "1.050", fg: "1.016" },
-    { beer: "Skeisen Weiss Wisswass Weizen-Wasser", batch: 12, brewedOn: "2023-11-07", abv: "4.1%", ibu: 12, ebc: 8, og: "1.042", fg: "1.011" },
+    { beer: "Skeisen Weiss Wisswass Weizen-Wasser", batch: 12, displayName: "Skeisen Weiss Wisswass Weizen-Wasser - Batch #8", brewedOn: "2023-11-07", abv: "4.1%", ibu: 12, ebc: 8, og: "1.042", fg: "1.011" },
     { beer: "Witty Peach", batch: 13, displayName: "Witty Peach - Batch #8", brewedOn: "2023-11-26", abv: "5.0%", ibu: 26, ebc: 9, og: "1.047", fg: "1.009" },
     { beer: "Pils Beer With Me", batch: 14, brewedOn: "2023-12-10", abv: "4.2%", ibu: 20, ebc: 8, og: "1.042", fg: "1.011" },
     { beer: "Lager '76", batch: 15, brewedOn: "2024-07-04", abv: "5.1%", ibu: 19, ebc: 9, og: "1.051", fg: "1.012" },
