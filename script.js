@@ -33,6 +33,11 @@ const manualMatches = {
 const batchHistory = [
     { beer: "Witty Peach", displayName: "Witty Peach - Batch #1", brewedOn: "2017-04-21", photos: [{ file: "Witty Peach mai 2017.JPG", caption: "Servering, mai 2017" }] },
     { beer: "Witty Peach", displayName: "Witty Peach - Batch #2", brewedOn: "2017-06-04" },
+    { beer: "SvinPils", brewedOn: "2017-03-03" },
+    { beer: "Funky Flaten", brewedOn: "2017-03-18" },
+    { beer: "Julegeit", brewedOn: "2017-10-01" },
+    { beer: "Skeisen Weiss Wisswass Weizen-Wasser", displayName: "Skeisen Weiss Wisswass Weizen-Wasser - Batch #6", brewedOn: "2018-02-21" },
+    { beer: "Mangohumle", brewedOn: "2018-02-03" },
     { beer: "Witty Peach", displayName: "Witty Peach - Batch #3", brewedOn: "2018-01-06" },
     { beer: "Witty Peach", displayName: "Witty Peach - Batch #4", brewedOn: "2018-05-06" },
     { beer: "Witty Peach", displayName: "Witty Peach - Batch #5", brewedOn: "2019-05-04" },
