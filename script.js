@@ -32,14 +32,15 @@ const manualMatches = {
 
 const batchHistory = [
     { beer: "Witty Peach", brewedOn: "2017-05", photos: [{ file: "Witty Peach mai 2017.JPG", caption: "Servering, mai 2017" }] },
+    { beer: "Witty Peach", displayName: "Witty Peach - Batch #5", brewedOn: "2019-05" },
     { beer: "Kveik Pale Ale 200 BPM", batch: 1, brewedOn: "2020-06-14", abv: "4.7%", ibu: 36, ebc: 13, og: "1.050", fg: "1.011" },
     { beer: "Porter Salut Britain", batch: 2, brewedOn: "2021-06-05", abv: "4.7%", ibu: 34, ebc: 75, og: "1.051", fg: "1.015" },
     { beer: "Pils Under Press", batch: 3, brewedOn: "2021-02-22", abv: "5.3%", ibu: 28, ebc: 8, og: "1.047", fg: "1.007", label: "Utepils" },
-    { beer: "Witty Peach", batch: 4, brewedOn: "2021-03-13", abv: "5.1%", ibu: 25, ebc: 8, og: "1.051", fg: "1.012" },
+    { beer: "Witty Peach", batch: 4, displayName: "Witty Peach - Batch #6", brewedOn: "2021-02", abv: "5.1%", ibu: 25, ebc: 8, og: "1.051", fg: "1.012" },
     { beer: "Knusk IPA", batch: 5, brewedOn: "2021-03-12", abv: "8.1%", ibu: 20, ebc: 8, og: "1.061", fg: "0.999" },
     { beer: "Porter Salut Britain", batch: 6, brewedOn: "2021-05-01", abv: "5.8%", ibu: 32, ebc: 70, og: "1.062", fg: "1.018" },
     { beer: "Sur Flaten", batch: 7, brewedOn: "2021-06-03", abv: "5.5%", ibu: 20, ebc: 12, og: "1.051", fg: "1.009" },
-    { beer: "Witty Peach", batch: 8, brewedOn: "2021-08-25", abv: "5.5%", ibu: 26, ebc: 9, og: "1.051", fg: "1.009" },
+    { beer: "Witty Peach", batch: 8, displayName: "Witty Peach - Batch #7", brewedOn: "2021-08-25", abv: "5.5%", ibu: 26, ebc: 9, og: "1.051", fg: "1.009" },
     { beer: "Pils Under Press", batch: 9, brewedOn: "2022-08-23", abv: "5.4%", ibu: 37, ebc: 6, og: "1.047", fg: "1.006" },
     { beer: "Porter Salut Britain", batch: 10, displayName: "Porter Salut Britain - Batch #3", brewedOn: "2022-10-13", abv: "6.2%", ibu: 32, ebc: 71, og: "1.062", fg: "1.015" },
     { beer: "Pure Pale Ale", batch: 11, brewedOn: "2023-05-21", abv: "4.9%", ibu: 39, ebc: 16, og: "1.050", fg: "1.016" },
