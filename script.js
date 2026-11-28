@@ -31,7 +31,10 @@ const manualMatches = {
 };
 
 const batchHistory = [
-    { beer: "Witty Peach", brewedOn: "2017-05", photos: [{ file: "Witty Peach mai 2017.JPG", caption: "Servering, mai 2017" }] },
+    { beer: "Witty Peach", displayName: "Witty Peach - Batch #1", brewedOn: "2017-05", photos: [{ file: "Witty Peach mai 2017.JPG", caption: "Servering, mai 2017" }] },
+    { beer: "Witty Peach", displayName: "Witty Peach - Batch #2", brewedOn: "2017-06" },
+    { beer: "Witty Peach", displayName: "Witty Peach - Batch #3", brewedOn: "2018-01" },
+    { beer: "Witty Peach", displayName: "Witty Peach - Batch #4", brewedOn: "2018-05" },
     { beer: "Witty Peach", displayName: "Witty Peach - Batch #5", brewedOn: "2019-05" },
     { beer: "Kveik Pale Ale 200 BPM", batch: 1, brewedOn: "2020-06-14", abv: "4.7%", ibu: 36, ebc: 13, og: "1.050", fg: "1.011" },
     { beer: "Porter Salut Britain", batch: 2, brewedOn: "2021-06-05", abv: "4.7%", ibu: 34, ebc: 75, og: "1.051", fg: "1.015" },
