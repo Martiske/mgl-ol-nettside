@@ -28,6 +28,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: var(--anchor-scroll-offset, 80px);
 }
 
 body {

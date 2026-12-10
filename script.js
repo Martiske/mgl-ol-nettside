@@ -18,6 +18,17 @@ updateHolidayDecorVisibility();
 window.setInterval(updateHolidayDecorVisibility, 60_000);
 document.addEventListener("visibilitychange", updateHolidayDecorVisibility);
 
+function updateAnchorScrollOffset() {
+    const siteNav = document.querySelector(".site-nav");
+    if (!siteNav) return;
+    const offset = Math.ceil(siteNav.getBoundingClientRect().height + 16);
+    document.documentElement.style.setProperty("--anchor-scroll-offset", `${offset}px`);
+}
+
+updateAnchorScrollOffset();
+window.addEventListener("resize", updateAnchorScrollOffset);
+document.fonts?.ready.then(updateAnchorScrollOffset);
+
 const manualMatches = {
     "Rett i Vranga Premium": "Rett i Vranga.jpg",
     "Rett i Vranga": "Tina 40 Rett i Vranga.jpg",
