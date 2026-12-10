@@ -307,19 +307,33 @@ textarea {
 
 .news-ribbon {
     position: absolute;
-    top: 20px;
-    right: -45px;
-    width: 160px;
-    padding: 7px 0;
-    transform: rotate(35deg);
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.news-ribbon::before {
+    position: absolute;
+    inset: 0;
+    content: "";
     background: #9f3424;
+    clip-path: polygon(42% 0, 60% 0, 100% 36%, 100% 54%, 42% 12%);
+}
+
+.news-ribbon-text {
+    position: absolute;
+    top: 20%;
+    left: 48%;
+    width: 58%;
+    padding: 7px 0;
+    transform: rotate(38deg);
     color: #fff8ef;
     font-size: 0.78rem;
     font-weight: 800;
     letter-spacing: 0.08em;
     text-align: center;
     text-transform: uppercase;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 }
 
 .toolbar {
@@ -875,9 +889,17 @@ textarea {
     }
 
     .news-ribbon {
-        top: 22px;
-        right: -55px;
-        width: 120px;
+        overflow: hidden;
+    }
+
+    .news-ribbon::before {
+        clip-path: polygon(38% 0, 58% 0, 100% 36%, 100% 56%, 38% 12%);
+    }
+
+    .news-ribbon-text {
+        top: 20%;
+        left: 42%;
+        width: 68%;
         padding: 5px 0;
         font-size: 0.62rem;
     }
