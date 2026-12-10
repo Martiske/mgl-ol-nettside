@@ -100,8 +100,13 @@ textarea {
     width: auto;
     height: 106px;
     max-width: none;
+    visibility: hidden;
     filter: drop-shadow(0 5px 10px rgba(54, 23, 11, 0.16));
     pointer-events: none;
+}
+
+html.holiday-season .header-inner img.holiday-decor {
+    visibility: visible;
 }
 
 .header-inner img.holiday-decor-left {

@@ -1,3 +1,23 @@
+const osloCalendar = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Oslo",
+    month: "numeric",
+    day: "numeric"
+});
+
+function updateHolidayDecorVisibility() {
+    const dateParts = Object.fromEntries(
+        osloCalendar.formatToParts(new Date())
+            .filter((part) => part.type === "month" || part.type === "day")
+            .map((part) => [part.type, Number(part.value)])
+    );
+    const isHolidaySeason = dateParts.month === 12 && dateParts.day >= 1 && dateParts.day <= 30;
+    document.documentElement.classList.toggle("holiday-season", isHolidaySeason);
+}
+
+updateHolidayDecorVisibility();
+window.setInterval(updateHolidayDecorVisibility, 60_000);
+document.addEventListener("visibilitychange", updateHolidayDecorVisibility);
+
 const manualMatches = {
     "Rett i Vranga Premium": "Rett i Vranga.jpg",
     "Rett i Vranga": "Tina 40 Rett i Vranga.jpg",
