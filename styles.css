@@ -314,25 +314,28 @@ textarea {
 
 .news-ribbon::before {
     position: absolute;
-    inset: 0;
+    top: 17.5%;
+    left: 75%;
+    width: 100%;
+    height: 11%;
     content: "";
+    transform: translate(-50%, -50%) rotate(45deg);
     background: #9f3424;
-    clip-path: polygon(42% 0, 60% 0, 100% 36%, 100% 54%, 42% 12%);
 }
 
 .news-ribbon-text {
     position: absolute;
-    top: 20%;
-    left: 48%;
-    width: 58%;
-    padding: 7px 0;
-    transform: rotate(38deg);
+    top: 17.5%;
+    left: 75%;
+    width: 100%;
+    transform: translate(-50%, -50%) rotate(45deg);
     color: #fff8ef;
     font-size: 0.78rem;
     font-weight: 800;
     letter-spacing: 0.08em;
     text-align: center;
     text-transform: uppercase;
+    white-space: nowrap;
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 }
 
@@ -888,19 +891,7 @@ textarea {
         border-radius: 8px;
     }
 
-    .news-ribbon {
-        overflow: hidden;
-    }
-
-    .news-ribbon::before {
-        clip-path: polygon(38% 0, 58% 0, 100% 36%, 100% 56%, 38% 12%);
-    }
-
     .news-ribbon-text {
-        top: 20%;
-        left: 42%;
-        width: 68%;
-        padding: 5px 0;
         font-size: 0.62rem;
     }
 
