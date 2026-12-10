@@ -78,6 +78,7 @@ textarea {
 }
 
 .header-inner {
+    position: relative;
     max-width: 760px;
     margin: 0 auto;
     display: flex;
@@ -90,6 +91,25 @@ textarea {
 .header-inner img {
     width: 122px;
     filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.08));
+}
+
+.header-inner img.holiday-decor {
+    position: absolute;
+    top: -4px;
+    z-index: 1;
+    width: auto;
+    height: 106px;
+    max-width: none;
+    filter: drop-shadow(0 5px 10px rgba(54, 23, 11, 0.16));
+    pointer-events: none;
+}
+
+.header-inner img.holiday-decor-left {
+    left: calc(50% - 137px);
+}
+
+.header-inner img.holiday-decor-right {
+    left: calc(50% + 66px);
 }
 
 .site-title {
@@ -854,6 +874,19 @@ textarea {
     .site-header {
         padding-left: 16px;
         padding-right: 16px;
+    }
+
+    .header-inner img.holiday-decor {
+        top: 0;
+        height: 88px;
+    }
+
+    .header-inner img.holiday-decor-left {
+        left: calc(50% - 118px);
+    }
+
+    .header-inner img.holiday-decor-right {
+        left: calc(50% + 60px);
     }
 
     .site-nav {
